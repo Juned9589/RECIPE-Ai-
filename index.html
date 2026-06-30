@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css" />
+  <title>Recipe AI Assistant</title>
+</head>
+
+<body class="min-h-screen flex flex-col items-center justify-center bg-fixed bg-cover bg-center text-gray-900 " style="background-image:url(assets/recipe\ img\ 2.\ \ jpg.jpg);">
+
+  <div class="bg-white/30 backdrop-blur-lg rounded-3xl shadow-2xl w-full max-w-2xl p-6 flex flex-col h-[90vh]">
+
+    <header class="text-center mb-4">
+      <h1 id="head" class="text-4xl font-extrabold text-white drop-shadow-lg tracking-wide">🍳 YUMMIFY</h1>
+      <p class="text-sm text-white/80 mt-1">AI THAT TURNS INGREDIENTS INTO YUM ✨ 🤖</p>
+    </header>
+
+    <div id="chatBox" class="flex flex-col gap-3 overflow-y-auto flex-grow p-4 bg-white/20 rounded-2xl shadow-inner scrollbar-thin scrollbar-thumb-white/30 scrollbar-track-transparent"></div>
+
+    <form id="chatForm" class="flex gap-2 mt-4">
+      <textarea
+        id="Ingredients"
+        placeholder="Type ingredients... e.g. tomato, onion, potato"
+        class="flex-grow resize-none border border-white/40 rounded-2xl p-3 text-sm bg-white/30 text-gray-900 placeholder-gray-700 focus:ring-2 focus:ring-pink-400 focus:outline-none backdrop-blur-md"
+      ></textarea>
+      <button
+        class="bg-gradient-to-r from-pink-500 to-purple-600 text-white px-5 py-3 rounded-2xl font-semibold hover:opacity-90 transition-all active:scale-95 shadow-lg"
+      >
+        🍲
+      </button>
+    </form>
+
+  </div>
+
+  <footer class="mt-4 text-xs font-bold text-white/70">Made with ❤️ By Junaid</footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
